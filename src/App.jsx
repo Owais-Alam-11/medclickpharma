@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ScrollToTop from "./Scroll";
-import Homepage from "./Footer/HomePage";
+import Homepage from "./MainPage/HomePage";
 import Avanifil from "./Mens_Health/Avanifil";
 import Dapoxetine from "./Mens_Health/Dapoxetine";
 import Contraceptives from "./WomensHealth/Contraceptives";
